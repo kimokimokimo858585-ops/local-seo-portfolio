@@ -20,5 +20,4 @@ The site makes no client-results, ranking, traffic, lead, or revenue claims. It 
 
 - Confirm that employment details and certificate names/dates match your records and are okay to publish.
 - Add your exact degree and institution in the Education section when you are ready to share those details.
-- The Upwork button points to your supplied profile link; GitHub Pages does not change Upwork's visibility setting.
 - The Bright Dental Care sample is fictional. Do not represent it as paid client work or as measured results.
