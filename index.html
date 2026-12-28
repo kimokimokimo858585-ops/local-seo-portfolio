@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Evidence-led Local SEO audits, Google Business Profile reviews, and practical website recommendations from a Canada-based analyst working with clients worldwide.">
   <meta name="theme-color" content="#10263b">
+  <meta property="og:title" content="Local SEO Audits | Canada-Based, Worldwide">
+  <meta property="og:description" content="Evidence-led Local SEO reviews, practical recommendations, and transparent reporting for businesses worldwide.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kimokimokimo858585-ops.github.io/local-seo-portfolio/">
   <title>Local SEO Audits | Canada-Based, Worldwide</title>
   <style>
     :root {
@@ -21,6 +25,9 @@
     * { box-sizing: border-box; }
     body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
     a { color: inherit; }
+    a:focus-visible { outline: 3px solid #f6c95d; outline-offset: 4px; }
+    .skip-link { position: absolute; top: 12px; left: 12px; z-index: 1; padding: 10px 14px; transform: translateY(-160%); border-radius: 8px; background: #fff; color: var(--navy); font-weight: 750; }
+    .skip-link:focus { transform: translateY(0); }
     .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
     header { background: var(--navy); color: var(--white); padding: 22px 0 76px; }
     .topline { display: flex; justify-content: space-between; gap: 18px; align-items: center; }
@@ -51,6 +58,8 @@
     .step { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
     .step::before { counter-increment: step; content: "0" counter(step); display: block; color: var(--teal); font-weight: 850; font-size: .85rem; margin-bottom: 8px; }
     .details { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .contact-card { background: var(--navy); color: var(--white); }
+    .contact-card p { max-width: 680px; color: #d4dfeb; }
     .tags { display: flex; gap: 8px; flex-wrap: wrap; padding: 0; list-style: none; }
     .tags li { border: 1px solid var(--line); background: #fff; padding: 5px 10px; border-radius: 999px; color: var(--muted); font-size: .9rem; }
     footer { background: var(--navy); color: #d4dfeb; padding: 26px 0; font-size: .9rem; }
@@ -65,6 +74,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
     <div class="wrap">
       <div class="topline">
@@ -73,6 +83,7 @@
           <a href="#services">Services</a>
           <a href="#sample">Sample work</a>
           <a href="#background">Background</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
       <p class="eyebrow">Canada-based · Available worldwide</p>
@@ -85,7 +96,7 @@
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main-content" class="wrap">
     <section id="services">
       <h2>How I can help</h2>
       <p class="intro">I review available evidence, explain what it can—and cannot—show, and turn the findings into useful priorities. Project scope depends on the business, target location, language, and access provided.</p>
@@ -144,6 +155,14 @@
         <li>Local SEO</li><li>Google Business Profile</li><li>Keyword Research</li><li>On-Page SEO</li><li>SEO Audits</li><li>Competitor Research</li><li>Online Reputation Management</li><li>Landing Page Optimization</li><li>Digital Marketing Strategy</li>
       </ul>
       <p class="intro">I work with clients worldwide. Local recommendations are tailored to each client's target geography, services, and language. Rankings and lead volumes are not guaranteed.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="card contact-card">
+        <h2 id="contact-title">Have a local search question?</h2>
+        <p>Share your goals and target area through Upwork to discuss a practical, evidence-led review for your business.</p>
+        <a class="button button-primary" href="https://www.upwork.com/freelancers/~015a66e26ba737e1e0?mp_source=share" target="_blank" rel="noopener noreferrer">Contact me on Upwork</a>
+      </div>
     </section>
   </main>
 
