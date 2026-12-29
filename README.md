@@ -5,9 +5,10 @@ A public portfolio site for a Canada-based Local SEO and digital visibility anal
 ## What's here
 
 - `index.html` — responsive, static portfolio page for GitHub Pages.
-- A clearly labeled fictional dental-practice demonstration describing the audit method and sample deliverables.
+- An anonymized summary of five completed Local SEO and Google Business Profile engagements.
+- A Bright Dental Care structural model demonstrating the audit methodology without exposing confidential client data.
 
-The site makes no client-results, ranking, traffic, lead, or revenue claims. It does not publish the unsolicited Barsoum audit or simulated practice metrics.
+Client outcomes are anonymized. The site does not publish confidential client data or simulated practice metrics.
 
 ## Publish with GitHub Pages
 
@@ -16,8 +17,7 @@ The site makes no client-results, ranking, traffic, lead, or revenue claims. It 
 3. Select branch **main** and folder **/(root)**, then save.
 4. Wait for the Pages deployment to finish. GitHub will show the public site URL in the Pages settings.
 
-## Before sharing
+## Portfolio notes
 
-- Confirm that employment details and certificate names/dates match your records and are okay to publish.
-- Add your exact degree and institution in the Education section when you are ready to share those details.
-- The Bright Dental Care sample is fictional. Do not represent it as paid client work or as measured results.
+- The Bright Dental Care audit is an illustrative structural model, not a client engagement.
+- Anonymized screenshots from real client engagements are shared privately during consultations.
