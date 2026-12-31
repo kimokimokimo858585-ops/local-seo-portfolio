@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimokimokimo858585-ops.github.io/local-seo-portfolio/sitemap.xml
